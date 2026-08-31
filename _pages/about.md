@@ -24,7 +24,9 @@ My research interest focuses on interactive machine learning, visual analytics, 
 
 
 # 🔥 News
-- *2026.4*: &nbsp;🎉🎉 One paper about Regulation-based Anomaly Detection is accepted by ACL.
+- *2026.4*: &nbsp;🎉🎉 One paper about Causal-driven anomaly detection is accepted by EMNLP.
+- *2026.8*: &nbsp;🎉🎉 One paper about Causal-driven virtual cell is accepted by IEEE VIS.
+- *2026.4*: &nbsp;🎉🎉 One paper about Regulation-based anomaly detection is accepted by ACL.
 - *2025.10*: &nbsp;🎉🎉 One paper about MLLM evaluation on Infographic charts is accepted by NeurIPS.
 - *2025.7*: &nbsp;🎉🎉 One paper about dataset expansion is accepted by ACM MM.
 - *2025.7*: &nbsp;🎉🎉 One paper about intelligent breeding is accepted by IEEE VIS.
@@ -36,17 +38,37 @@ My research interest focuses on interactive machine learning, visual analytics, 
 - *2024.9*: &nbsp;🎉🎉 Invited as an Archive Chair for IEEE VIS 2025.
 - *2024.9*: &nbsp;🎉🎉 Invited as a Program Committee member for IEEE PacificVis (Journal Track) 2025.
 - *2024.7*: &nbsp;🎉🎉 Awarded Doctoral Dissertation Award of China Graphics Society.
-- *2024.4*: &nbsp;🎉🎉 One paper is accepted by CAD&CG.
-- *2024.4*: &nbsp;🎉🎉 Invited as a Program Committee member for IEEE VIS 2024.
-<!-- - *2024.2*: &nbsp;🎉🎉 Invited as a [Distinguished Reviewer](https://dl.acm.org/journal/tiis/editorial-board) for TiiS. -->
-<!-- - *2024.1*: &nbsp;🎉🎉 I gave a guest talk at BUPT VCIS lab. -->
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/CausalTAD.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Integrating Data Validation with Large Language Models for Regulation-Guided Tabular Anomaly Detection](https://openreview.net/pdf?id=F8QavBZLyh)
+
+Ruiqi Wang, Ruikang Liu, Runyu Chen, Haoxiang Suo, Zhiyi Peng, Zhuo Tang, **Changjian Chen**.
+
+EMNLP, 2026.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE VIS 2026</div><img src='images/CellLens.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Human-Guided Causal Knowledge Injection for Virtual Cells](https://arxiv.org/abs/2608.08430)
+
+Pengcheng Wang, **Changjian Chen**, Zhuo Tang, You Wu, Long Wang, Feng Yu and Kenli Li.
+
+IEEE VIS, 2026.
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2026</div><img src='images/RegValidator.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Integrating Data Validation with Large Language Models for Regulation-Guided Tabular Anomaly Detection](https://openreview.net/pdf?id=F8QavBZLyh)
+[Integrating Data Validation with Large Language Models for Regulation-Guided Tabular Anomaly Detection](https://aclanthology.org/2026.acl-long.297/)
 
 Haoliang Huang, Zihuang Cai, Zhuo Tang, Yifan Liu, Chen Tian, Kenli Li, **Changjian Chen**.
 
