@@ -44,7 +44,7 @@ My research interest focuses on interactive machine learning, visual analytics, 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/CausalTAD.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Integrating Data Validation with Large Language Models for Regulation-Guided Tabular Anomaly Detection](https://openreview.net/pdf?id=F8QavBZLyh)
+[CausalTAD: Injecting Causal Knowledge into Large Language Models for Tabular Anomaly Detection](https://arxiv.org/abs/2602.07798)
 
 Ruiqi Wang, Ruikang Liu, Runyu Chen, Haoxiang Suo, Zhiyi Peng, Zhuo Tang, **Changjian Chen**.
 
