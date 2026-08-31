@@ -24,7 +24,7 @@ My research interest focuses on interactive machine learning, visual analytics, 
 
 
 # 🔥 News
-- *2026.4*: &nbsp;🎉🎉 One paper about Causal-driven anomaly detection is accepted by EMNLP.
+- *2026.10*: &nbsp;🎉🎉 One paper about Causal-driven anomaly detection is accepted by EMNLP.
 - *2026.8*: &nbsp;🎉🎉 One paper about Causal-driven virtual cell is accepted by IEEE VIS.
 - *2026.4*: &nbsp;🎉🎉 One paper about Regulation-based anomaly detection is accepted by ACL.
 - *2025.10*: &nbsp;🎉🎉 One paper about MLLM evaluation on Infographic charts is accepted by NeurIPS.
