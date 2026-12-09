@@ -24,6 +24,7 @@ My research interest focuses on interactive machine learning, visual analytics, 
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Two paper about time series forecasting is accepted by AAAI.
 - *2026.10*: &nbsp;🎉🎉 One paper about Causal-driven anomaly detection is accepted by EMNLP.
 - *2026.8*: &nbsp;🎉🎉 One paper about Causal-driven virtual cell is accepted by IEEE VIS.
 - *2026.4*: &nbsp;🎉🎉 One paper about Regulation-based anomaly detection is accepted by ACL.
@@ -34,10 +35,6 @@ My research interest focuses on interactive machine learning, visual analytics, 
 - *2025.2*: &nbsp;🎉🎉 Awarded the Outstanding Reviewer of CAD&CG.
 - *2025.1*: &nbsp;🎉🎉 One paper is accepted by IEEE PacificVis (Journal Track) 2025.
 - *2024.12*: &nbsp;🎉🎉 One paper is accepted by IEEE TVCG.
-- *2024.9*: &nbsp;🎉🎉 One paper is accepted by ECAI.
-- *2024.9*: &nbsp;🎉🎉 Invited as an Archive Chair for IEEE VIS 2025.
-- *2024.9*: &nbsp;🎉🎉 Invited as a Program Committee member for IEEE PacificVis (Journal Track) 2025.
-- *2024.7*: &nbsp;🎉🎉 Awarded Doctoral Dissertation Award of China Graphics Society.
 
 # 📝 Publications 
 
